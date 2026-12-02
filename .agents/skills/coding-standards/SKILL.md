@@ -19,9 +19,9 @@ Before changing code, check nearby implementations and project conventions. Reus
 
 ## Comments
 
-- Explain only why; use `*`, `!`, `?` or contextual `TODO:` labels where useful. Add `@param`/`@return` only when the signature lacks the type information.
-- Avoid commented-out code, context-free TODOs, banners, stale comments and docblocks that repeat signatures. Update or remove comments made incorrect by a change.
-- Keep lines under 180 characters and paragraphs to 1–3 lines; condense, split the function or move detail to docs when needed.
+- Default to no comments. Add one only when code and names cannot clearly express a non-obvious reason, constraint, invariant or workaround.
+- Do not narrate behavior, restate signatures or explain straightforward logic; prefer clearer names or simpler code. Add `@param`/`@return` only when needed information is missing from the signature.
+- Never leave commented-out code, context-free TODOs, banners or stale comments. Keep necessary comments short and update or remove them when code changes.
 
 ## TypeScript
 

@@ -21,9 +21,9 @@ Operating guidance: [`coding-standards`](../skills/coding-standards/SKILL.md), [
 
 ## Disciplined comments
 
-- Default to no comments on self-explanatory logic; comment only the `why` the code cannot show.
-- Forbidden: commented-out code, TODOs without context, stale comments and docblocks repeating the signature.
-- Comments must be short; when editing code update or delete comments that are no longer correct.
+- Default to no comments. Add one only when code and names cannot clearly express a non-obvious reason, constraint, invariant or workaround.
+- Do not narrate what the code does, restate a function signature, or explain straightforward logic. Prefer clearer names or simpler code.
+- Never leave commented-out code, context-free TODOs or stale comments. Keep necessary comments short and update or remove them when the code changes.
 
 Labels and length limits: [`coding-standards`](../skills/coding-standards/SKILL.md#comments).
 
